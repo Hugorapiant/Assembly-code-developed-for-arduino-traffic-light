@@ -1,1 +1,1 @@
-Assembly code for trafic lights programming. For more details contact me.
+Assembly Code for Traffic Light Control. For more details contact me.
